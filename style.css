@@ -38,6 +38,7 @@ h1, h2, h3, h4, .nav-item, .action-btn {
     z-index: 100;
     display: flex;
     flex-direction: column;
+    background-color: var(--bg-color);
 }
 
 .top-bar {
@@ -483,16 +484,13 @@ main {
 }
 
 .logo-v3-container {
-    background-color: #fff;
     padding: 10px;
-    display: inline-block;
 }
 
 .footer-logo-v3 {
     width: 140px; 
     height: auto;
     object-fit: contain;
-    filter: invert(1);
 }
 
 .copyright-bar {
@@ -735,22 +733,23 @@ main {
 }
 
 .mantis-scroll-container {
-    height: 150vh; /* High scroll area for the animation */
+    height: 120vh; /* creates scrollable area */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 80px; /* Distance from top divider initially */
     position: relative;
-    display: block;
-    margin-top: 0;
+    background-color: var(--bg-color);
 }
 
 .animated-mantis {
     position: sticky;
-    top: 50%; /* Center in viewport while scrolling */
+    top: 30vh; /* Sticks higher on the screen */
+    width: 60px; /* Base size */
+    z-index: 9999;
+    transition: transform 0.1s ease-out;
     transform-origin: center center;
-    width: 50px; /* Small initially */
-    margin: 0 auto;
-    display: block;
-    z-index: 101; /* Above all other standard content */
     filter: drop-shadow(0 0 10px rgba(0,0,0,0.8));
-    /* Transition applied by JS directly for performance */
 }
 
 /* Coming Soon Section */

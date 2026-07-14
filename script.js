@@ -210,10 +210,37 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Color Selection
     const colorBtns = document.querySelectorAll('.color-btn');
+    const carouselSlides = document.querySelectorAll('.carousel-slide');
+    
+    // Arrays for image sources
+    const imagesOrange = ['assets/Prueba ficha.jpg', 'assets/Prueba ficha 2.jpg', 'assets/Prueba ficha 3.jpg'];
+    const imagesWhite = ['assets/White_1.png', 'assets/White_2.png', 'assets/White_3.png'];
+    
     colorBtns.forEach(btn => {
         btn.addEventListener('click', () => {
-            colorBtns.forEach(b => b.classList.remove('selected'));
-            btn.classList.add('selected');
+            colorBtns.forEach(b => b.classList.remove('selected', 'active'));
+            btn.classList.add('selected', 'active');
+            
+            const color = btn.getAttribute('data-color');
+            const detailAddBtn = document.querySelector('.add-to-cart-detail');
+            
+            if (color === 'white' && carouselSlides.length >= 3) {
+                carouselSlides[0].src = imagesWhite[0];
+                carouselSlides[1].src = imagesWhite[1];
+                carouselSlides[2].src = imagesWhite[2];
+                if (detailAddBtn) {
+                    detailAddBtn.setAttribute('data-img', imagesWhite[0]);
+                    detailAddBtn.setAttribute('data-name', 'CAMISETA NYMPH BLANCA');
+                }
+            } else if (color === 'orange' && carouselSlides.length >= 3) {
+                carouselSlides[0].src = imagesOrange[0];
+                carouselSlides[1].src = imagesOrange[1];
+                carouselSlides[2].src = imagesOrange[2];
+                if (detailAddBtn) {
+                    detailAddBtn.setAttribute('data-img', imagesOrange[0]);
+                    detailAddBtn.setAttribute('data-name', 'CAMISETA NYMPH');
+                }
+            }
         });
     });
 

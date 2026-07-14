@@ -51,7 +51,7 @@
             <div class="hero-content">
                 <img src="assets/Logo v2 blanco.png" alt="SERVIDOR MANTIS" class="hero-logo">
                 <h2 class="hero-subtitle">UNA METAMORFOSIS<br>CONSTANTE</h2>
-                <button class="action-btn explorar-btn">EXPLORAR</button>
+                <button class="action-btn explorar-btn" onclick="document.getElementById('shop-all').scrollIntoView({behavior: 'smooth'})">EXPLORAR</button>
             </div>
         </section>
 
@@ -73,7 +73,8 @@
                             
                             <!-- Top color bar -->
                             <div class="product-color-top">
-                                <span class="color-indicator"></span>
+                                <span class="color-indicator" style="background-color: #ff5722;"></span>
+                                <span class="color-indicator" style="background-color: #ffffff; border: 1px solid #000; margin-left: 5px;"></span>
                             </div>
                             <!-- First bottom bar: Name -->
                             <div class="product-name-bar">
@@ -93,10 +94,11 @@
                 <div class="product-card">
                     <div class="product-image-container">
                         <img src="assets/Marco-producto.png" alt="Marco" class="product-frame-img">
-                        <img src="assets/Prueba ficha 2.jpg" alt="Producto Mantis 2" class="product-img">
+                        <img src="assets/White_3.png" alt="Producto Mantis 2" class="product-img">
                         
                         <div class="product-color-top">
-                            <span class="color-indicator"></span>
+                                <span class="color-indicator" style="background-color: #ff5722;"></span>
+                                <span class="color-indicator" style="background-color: #ffffff; border: 1px solid #000; margin-left: 5px;"></span>
                         </div>
                         
                         <div class="product-name-bar">
@@ -104,8 +106,8 @@
                         </div>
                         
                         <div class="product-price-bar">
-                            <button class="add-to-cart-btn" data-id="2" data-name="MANTIS MOUSE" data-price="89.99" data-img="assets/Prueba ficha 2.jpg">AÑADIR</button>
-                            <p class="product-price">89,99 €</p>
+                            <button class="add-to-cart-btn" data-id="2" data-name="CAMISETA NYMPH BLANCA" data-price="37.95" data-img="assets/White_3.png">AÑADIR</button>
+                            <p class="product-price">37,95 €</p>
                         </div>
                     </div>
                 </div>
@@ -120,11 +122,9 @@
         </div>
 
         <!-- Nymph Phase Section -->
-        <section id="nymph-phase" class="campaign-section">
-            <div class="campaign-content">
-                <img src="assets/CARRUSEL_01.jpg" alt="Nymph Phase Campaign" class="campaign-img">
-                <button class="action-btn outline">EXPLORAR FASE</button>
-            </div>
+        <section id="nymph-phase" class="campaign-section" style="position: relative; display: flex; justify-content: center; align-items: center; padding: 0; margin-bottom: -5px;">
+            <img src="assets/CARRUSEL_01.jpg" alt="Nymph Phase Campaign" class="campaign-img" style="width: 100%; display: block;">
+            <h2 class="coming-soon-text">NYMPH PHASE<br><span style="font-size: 0.5em;">COMING SOON</span></h2>
         </section>
 
     </main>
@@ -141,7 +141,7 @@
                 
                 <div class="footer-section mt-4">
                     <h4 class="footer-heading">SIGUENOS</h4>
-                    <a href="#" class="footer-link">Instagram</a>
+                    <a href="https://www.instagram.com/servidormantis/" target="_blank" class="footer-link">Instagram</a>
                     <a href="#" class="footer-link">X</a>
                 </div>
             </div>
