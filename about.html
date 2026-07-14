@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>MANTIS | Identidad</title>
+    
+    <!-- Google Fonts: Orbitron Only -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="top-bar">
+            <div class="top-logo-left">
+                <img src="assets/Logo v1 negro.png" alt="Servidor Mantis" class="logo-text-img">
+            </div>
+            <div class="top-logo-right">
+                <img src="assets/Tribal Mantis 3d@72x-8.png" alt="Tribal Mantis" class="logo-tribal-img">
+            </div>
+        </div>
+        
+        <div class="nav-bar-container">
+            <div class="nav-bar">
+                <button id="menu-toggle" class="nav-item">MENU</button>
+                <a href="#" class="nav-item">ACCESO</a>
+                <a href="#" class="nav-item">CARRITO (0)</a>
+            </div>
+            
+            <!-- Dropdown Menu -->
+            <div id="dropdown-menu" class="dropdown-menu">
+                <a href="index.html#shop-all" class="dropdown-item"><span class="item-text">SHOP ALL</span></a>
+                <a href="index.html#nymph-phase" class="dropdown-item"><span class="item-text">NYMPH PHASE</span></a>
+                <a href="about.html" class="dropdown-item"><span class="item-text">ABOUT</span></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="about-main">
+        <!-- Divider acting as Identidad Bar -->
+        <div class="catalog-header-container" style="margin-top: 40px;">
+            <div class="catalog-title-wrapper">
+                <h2 class="section-title">Identidad</h2>
+            </div>
+        </div>
+        
+        <section class="about-section">
+            <h3 class="about-question">¿Qué es Servidor Mantis?</h3>
+            
+            <div class="about-paragraphs">
+                <p>No nacemos de una tendencia.<br>Nacemos de una mutación.</p>
+                <p>Cada colección es una fase. Cada<br>prenda, una piel que se muda.</p>
+                <p>La entomología no es solo<br>metáfora: es el sistema que rige<br>cómo evolucionamos, cómo nos<br>desprendemos de lo que ya no<br>sirve y emergemos con una forma<br>nueva.</p>
+            </div>
+        </section>
+
+        <!-- Bottom metallic bar -->
+        <div class="catalog-header-container" style="margin-top: 60px;">
+            <div class="bottom-metal-bar"></div>
+        </div>
+        
+        <!-- Scroll Animation Area -->
+        <div class="mantis-scroll-container">
+            <img src="assets/Mantis 3d@72x-8.png" alt="Mantis 3D" id="animated-mantis" class="animated-mantis">
+        </div>
+        
+        <!-- Coming Soon Section -->
+        <section class="coming-soon-section">
+            <img src="assets/CARRUSEL_02.jpg" alt="Nymph Phase Coming Soon" class="coming-soon-bg">
+            <h2 class="coming-soon-text">NYMPH PHASE<br><span style="font-size: 0.5em;">COMING SOON</span></h2>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <div class="footer-section">
+                    <h4 class="footer-heading">CONTACTO</h4>
+                    <a href="mailto:servidormantis@gmail.com" class="footer-link">servidormantis@gmail.com</a>
+                    <p class="footer-text">673 185 012</p>
+                </div>
+                
+                <div class="footer-section mt-4">
+                    <h4 class="footer-heading">SIGUENOS</h4>
+                    <a href="#" class="footer-link">Instagram</a>
+                    <a href="#" class="footer-link">X</a>
+                </div>
+            </div>
+            
+            <div class="footer-right">
+                <div class="logo-v3-container">
+                    <img src="assets/Logo v3.png" alt="Servidor Mantis V3" class="footer-logo-v3">
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright-bar">
+            <p>&copy; 2026, SERVIDOR MANTIS</p>
+            <p>TODOS LOS DERECHOS RESERVADOS.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Cart Icon -->
+    <div id="floating-cart-icon" class="floating-cart-icon">
+        <img src="assets/Isotipo_mantis.png" alt="Cart" style="width: 28px; height: 28px; object-fit: contain;">
+        <span id="cart-badge" class="cart-badge">0</span>
+    </div>
+
+    <!-- Floating Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <span class="cart-title">TU CARRITO</span>
+            <button id="close-cart" class="close-cart-btn">&gt;</button>
+        </div>
+        <div class="cart-body">
+            <div id="cart-items-container">
+                <!-- Items injected here via JS -->
+            </div>
+            
+            <div class="cart-separator"></div>
+            
+            <div class="cart-total-section">
+                <span class="total-label">TOTAL</span>
+                <span id="cart-total-price" class="total-price">0,00 €</span>
+            </div>
+            
+            <button class="verificar-btn">VERIFICAR</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
