@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>MANTIS | CHECKOUT</title>
+    
+    <!-- Google Fonts: Orbitron Only -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="top-bar">
+            <div class="top-logo-left">
+                <a href="index.html">
+                    <img src="../WEB ASSSETS/Logo v1 negro.png" alt="Servidor Mantis" class="logo-text-img">
+                </a>
+            </div>
+            <div class="top-logo-right">
+                <a href="index.html">
+                    <img src="../WEB ASSSETS/Tribal Mantis 3d@72x-8.png" alt="Tribal Mantis" class="logo-tribal-img">
+                </a>
+            </div>
+        </div>
+        
+        <div class="nav-bar-container">
+            <div class="nav-bar">
+                <button id="menu-toggle" class="nav-item">MENU</button>
+                <a href="#" class="nav-item">ACCESO</a>
+                <a href="#" class="nav-item">CARRITO (0)</a>
+            </div>
+            
+            <!-- Dropdown Menu -->
+            <div id="dropdown-menu" class="dropdown-menu">
+                <a href="index.html#shop-all" class="dropdown-item"><span class="item-text">SHOP ALL</span></a>
+                <a href="index.html#nymph-phase" class="dropdown-item"><span class="item-text">NYMPH PHASE</span></a>
+                <a href="about.html" class="dropdown-item"><span class="item-text">ABOUT</span></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="checkout-main">
+        <div class="checkout-container">
+            <!-- Form Start -->
+            <form class="checkout-form" action="#" method="POST">
+                
+                <!-- CONTACTO -->
+                <div class="form-section">
+                    <h3 class="form-section-title">CONTACTO</h3>
+                    <input type="email" class="checkout-input" placeholder="Correo electrónico" required>
+                </div>
+
+                <!-- ENTREGA -->
+                <div class="form-section">
+                    <h3 class="form-section-title">ENTREGA</h3>
+                    
+                    <div class="form-group">
+                        <input type="text" class="checkout-input" placeholder="País / Región" required>
+                    </div>
+                    
+                    <div class="form-row">
+                        <input type="text" class="checkout-input half-width" placeholder="Nombre" required>
+                        <input type="text" class="checkout-input half-width" placeholder="Apellidos" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="text" class="checkout-input" placeholder="Dirección" required>
+                    </div>
+                    
+                    <div class="form-row">
+                        <input type="text" class="checkout-input half-width" placeholder="Código postal" required>
+                        <input type="text" class="checkout-input half-width" placeholder="Ciudad" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="tel" class="checkout-input" placeholder="Teléfono" required>
+                    </div>
+                    
+                    <div class="form-checkbox-group">
+                        <label class="custom-checkbox-container">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="checkbox-label">Envíame noticias y ofertas</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- MÉTODO DE PAGO -->
+                <div class="form-section">
+                    <h3 class="form-section-title">MÉTODO DE PAGO</h3>
+                    
+                    <div class="payment-method-bar">
+                        <span class="payment-method-text">Tarjeta de crédito</span>
+                        <img src="../WEB ASSSETS/[CITYPNG.COM]MasterCard & Visa Cards Logos Icons - 1500x1500.png" alt="Visa Mastercard" class="payment-logos">
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="text" class="checkout-input" placeholder="Número de tarjeta" required>
+                    </div>
+                    
+                    <div class="form-row">
+                        <input type="text" class="checkout-input half-width" placeholder="Expiración (MM/YY)" required>
+                        <input type="text" class="checkout-input half-width" placeholder="CVC" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="text" class="checkout-input" placeholder="Nombre del titular de la tarjeta" required>
+                    </div>
+                    
+                    <div class="form-checkbox-group">
+                        <label class="custom-checkbox-container">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="checkbox-label">Guardar información para futuras compras</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="form-submit-area">
+                    <button type="submit" class="action-btn outline pay-btn">PAGAR AHORA</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <!-- Footer omitted content for brevity, same as other pages -->
+    </footer>
+
+    <!-- Floating Cart Icon -->
+    <div id="floating-cart-icon" class="floating-cart-icon">
+        <img src="../WEB ASSSETS/Isotipo_mantis.png" alt="Cart" style="width: 28px; height: 28px; object-fit: contain;">
+        <span id="cart-badge" class="cart-badge">0</span>
+    </div>
+
+    <!-- Floating Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <!-- Sidebar content -->
+        <div class="cart-header">
+            <span class="cart-title">TU CARRITO</span>
+            <button id="close-cart" class="close-cart-btn">&gt;</button>
+        </div>
+        <div class="cart-body">
+            <div id="cart-items-container"></div>
+            <div class="cart-separator"></div>
+            <div class="cart-total-section">
+                <span class="total-label">TOTAL</span>
+                <span id="cart-total-price" class="total-price">0,00 €</span>
+            </div>
+            <button class="verificar-btn">VERIFICAR</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

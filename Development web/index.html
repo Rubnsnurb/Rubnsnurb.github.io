@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>MANTIS | Inicio</title>
+    
+    <!-- Google Fonts: Orbitron Only -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="top-bar">
+            <div class="top-logo-left">
+                <img src="../WEB ASSSETS/Logo v1 negro.png" alt="Servidor Mantis" class="logo-text-img">
+            </div>
+            <div class="top-logo-right">
+                <img src="../WEB ASSSETS/Tribal Mantis 3d@72x-8.png" alt="Tribal Mantis" class="logo-tribal-img">
+            </div>
+        </div>
+        
+        <div class="nav-bar-container">
+            <div class="nav-bar">
+                <button id="menu-toggle" class="nav-item">MENU</button>
+                <a href="#" class="nav-item">ACCESO</a>
+                <a href="#" class="nav-item">CARRITO (0)</a>
+            </div>
+            
+            <!-- Dropdown Menu -->
+            <div id="dropdown-menu" class="dropdown-menu">
+                <a href="index.html#shop-all" class="dropdown-item"><span class="item-text">SHOP ALL</span></a>
+                <a href="index.html#nymph-phase" class="dropdown-item"><span class="item-text">NYMPH PHASE</span></a>
+                <a href="about.html" class="dropdown-item"><span class="item-text">ABOUT</span></a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section con Video -->
+        <section class="hero-section">
+            <div class="hero-background">
+                <video autoplay loop muted playsinline class="bg-video">
+                    <source src="../WEB ASSSETS/Gif experimental.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="hero-content">
+                <img src="../WEB ASSSETS/Logo v2 blanco.png" alt="SERVIDOR MANTIS" class="hero-logo">
+                <h2 class="hero-subtitle">UNA METAMORFOSIS<br>CONSTANTE</h2>
+                <button class="action-btn explorar-btn">EXPLORAR</button>
+            </div>
+        </section>
+
+        <!-- Catalog Section -->
+        <section id="shop-all" class="shop-section">
+            <div class="catalog-header-container">
+                <div class="catalog-title-wrapper">
+                    <h2 class="section-title">Catálogo</h2>
+                </div>
+            </div>
+            
+            <div class="product-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card">
+                    <a href="producto.html" style="text-decoration: none;">
+                        <div class="product-image-container">
+                            <img src="../WEB ASSSETS/Marco-producto.png" alt="Marco" class="product-frame-img">
+                            <img src="../WEB ASSSETS/Prueba ficha.jpg" alt="Camiseta Nymph Front" class="product-img">
+                            
+                            <!-- Top color bar -->
+                            <div class="product-color-top">
+                                <span class="color-indicator"></span>
+                            </div>
+                            <!-- First bottom bar: Name -->
+                            <div class="product-name-bar">
+                                <span class="product-name">CAMISETA NYMPH</span>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <!-- Second bottom bar: Price and Add button -->
+                    <div class="product-price-bar">
+                        <button class="add-to-cart-btn" data-id="1" data-name="CAMISETA NYMPH" data-price="37.95" data-img="../WEB ASSSETS/Prueba ficha.jpg">AÑADIR</button>
+                        <p class="product-price">37,95 €</p>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="../WEB ASSSETS/Marco-producto.png" alt="Marco" class="product-frame-img">
+                        <img src="../WEB ASSSETS/Prueba ficha 2.jpg" alt="Producto Mantis 2" class="product-img">
+                        
+                        <div class="product-color-top">
+                            <span class="color-indicator"></span>
+                        </div>
+                        
+                        <div class="product-name-bar">
+                            <h3 class="product-name">MANTIS MOUSE</h3>
+                        </div>
+                        
+                        <div class="product-price-bar">
+                            <button class="add-to-cart-btn" data-id="2" data-name="MANTIS MOUSE" data-price="89.99" data-img="../WEB ASSSETS/Prueba ficha 2.jpg">AÑADIR</button>
+                            <p class="product-price">89,99 €</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Divider acting as Nymph Phase Bar -->
+        <div class="catalog-header-container" style="margin-top: 40px;">
+            <div class="catalog-title-wrapper">
+                <h2 class="section-title">NYMPH PHASE</h2>
+            </div>
+        </div>
+
+        <!-- Nymph Phase Section -->
+        <section id="nymph-phase" class="campaign-section">
+            <div class="campaign-content">
+                <img src="../WEB ASSSETS/CARRUSEL_01.jpg" alt="Nymph Phase Campaign" class="campaign-img">
+                <button class="action-btn outline">EXPLORAR FASE</button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <div class="footer-section">
+                    <h4 class="footer-heading">CONTACTO</h4>
+                    <a href="mailto:servidormantis@gmail.com" class="footer-link">servidormantis@gmail.com</a>
+                    <p class="footer-text">673 185 012</p>
+                </div>
+                
+                <div class="footer-section mt-4">
+                    <h4 class="footer-heading">SIGUENOS</h4>
+                    <a href="#" class="footer-link">Instagram</a>
+                    <a href="#" class="footer-link">X</a>
+                </div>
+            </div>
+            
+            <div class="footer-right">
+                <div class="logo-v3-container">
+                    <img src="../WEB ASSSETS/Logo v3.png" alt="Servidor Mantis V3" class="footer-logo-v3">
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright-bar">
+            <p>&copy; 2026, SERVIDOR MANTIS</p>
+            <p>TODOS LOS DERECHOS RESERVADOS.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Cart Icon -->
+    <div id="floating-cart-icon" class="floating-cart-icon">
+        <img src="../WEB ASSSETS/Isotipo_mantis.png" alt="Cart" style="width: 28px; height: 28px; object-fit: contain;">
+        <span id="cart-badge" class="cart-badge">0</span>
+    </div>
+
+    <!-- Floating Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <span class="cart-title">TU CARRITO</span>
+            <button id="close-cart" class="close-cart-btn">&gt;</button>
+        </div>
+        <div class="cart-body">
+            <div id="cart-items-container">
+                <!-- Items injected here via JS -->
+            </div>
+            
+            <div class="cart-separator"></div>
+            
+            <div class="cart-total-section">
+                <span class="total-label">TOTAL</span>
+                <span id="cart-total-price" class="total-price">0,00 €</span>
+            </div>
+            
+            <button class="verificar-btn">VERIFICAR</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
