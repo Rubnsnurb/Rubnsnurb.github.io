@@ -97,7 +97,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Add item to cart
     addToCartBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
+        btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
             const id = btn.getAttribute('data-id');
             const name = btn.getAttribute('data-name');
             const price = parseFloat(btn.getAttribute('data-price'));
@@ -243,6 +245,16 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
+
+    // Read URL params to select color
+    const urlParams = new URLSearchParams(window.location.search);
+    const targetColor = urlParams.get('color');
+    if (targetColor) {
+        const btnToSelect = document.querySelector(`.color-btn[data-color="${targetColor}"]`);
+        if (btnToSelect) {
+            btnToSelect.click();
+        }
+    }
 
     // Add to Cart from Detail Page
     const detailAddBtn = document.querySelector('.add-to-cart-detail');
